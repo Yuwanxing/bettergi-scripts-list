@@ -1,0 +1,49 @@
+{
+  "info": {
+    "authors": [
+      {
+        "links": "https://github.com/Yuwanxing",
+        "name": "YuSihang"
+      }
+    ],
+    "bgi_version": "0.45.0",
+    "description": "更新了2个在风龙废墟的嘟嘟莲位置",
+    "enable_monster_loot_split": false,
+    "last_modified_time": 1795972933358,
+    "map_match_method": "",
+    "map_name": "Teyvat",
+    "name": "07-嘟嘟莲-风龙废墟-2个-无草神",
+    "tags": [],
+    "type": "collect",
+    "version": "1.0"
+  },
+  "positions": [
+    {
+      "action": "force_tp",
+      "action_params": "",
+      "id": 1,
+      "move_mode": "walk",
+      "type": "teleport",
+      "x": 264,
+      "y": 2920
+    },
+    {
+      "action": "pick_around",
+      "action_params": "",
+      "id": 2,
+      "move_mode": "run",
+      "type": "path",
+      "x": 136,
+      "y": 2872
+    },
+    {
+      "action": "pick_around",
+      "action_params": "",
+      "id": 3,
+      "move_mode": "swim",
+      "type": "target",
+      "x": 102,
+      "y": 2920.3
+    }
+  ]
+}
